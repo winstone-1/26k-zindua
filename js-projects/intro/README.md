@@ -1,0 +1,22 @@
+- Variables
+- Data Types
+    - Strings
+    - Numbers
+      - Floating point Numbers
+      - Integers
+    - Booleans
+    - Undefined
+    - Null
+    - objects
+    - Arrays
+
+    - Conditional Statements  
+    - Loops
+    - Functions
+    - DOM
+    - Asynchronous Programming
+    - APIs
+    - OOP
+    - Testing with Jest
+    - jQuery
+    - Ajax
